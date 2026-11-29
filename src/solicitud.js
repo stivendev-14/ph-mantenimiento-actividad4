@@ -2,7 +2,8 @@ export const TIPOS = ['correctivo', 'adaptativo', 'perfectivo', 'preventivo'];
 
 let contador = 0;
 
-export function crearSolicitud({ titulo, tipo, fecha = new Date() }) {
+export function crearSolicitud({ titulo, tipo: tipoOriginal, fecha = new Date() }) {
+  const tipo = String(tipoOriginal).trim().toLowerCase();
   if (!titulo || !titulo.trim()) {
     throw new Error('El título es obligatorio');
   }
