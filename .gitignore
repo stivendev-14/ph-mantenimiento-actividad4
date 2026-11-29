@@ -1,0 +1,7 @@
+# Dependencias y salidas locales
+node_modules/
+dist/
+*.log
+
+# Material propio de la entrega (no se versiona)
+evidencias/
