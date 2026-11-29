@@ -10,7 +10,7 @@ export class Bitacora {
   }
 
   listar() {
-    return [...this.#solicitudes];
+    return [...this.#solicitudes].sort((a, b) => b.fecha - a.fecha);
   }
 
   filtrarPorTipo(tipo) {
