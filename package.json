@@ -4,6 +4,9 @@
   "description": "Bitácora de solicitudes de mantenimiento de software (actividad 4, Ibero)",
   "type": "module",
   "private": true,
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "build": "node scripts/verificar-sintaxis.mjs",
     "test": "node --test",
